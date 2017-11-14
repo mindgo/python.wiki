@@ -1,5 +1,5 @@
 Welcome to the python wiki!
-import numpy as np
+`import numpy as np
 import matplotlib.pyplot as plt 
 from matplotlib.finance import candlestick2_ohlc
 import datetime
@@ -66,4 +66,4 @@ plt.plot(list(data['ma30']),label='三十日均线')
 data['ma60']=pd.rolling_mean(data['close'],60)
 plt.plot(list(data['ma60']),label='六十日均线')
 plt.legend()
-print('沪深300走势图分析')
+print('沪深300走势图分析')`
